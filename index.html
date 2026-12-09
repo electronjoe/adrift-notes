@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="description" content="Wry, pocket-sized travel guides meant to be read aloud on location—built to work offline.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Adrift Notes">
+  <title>Adrift Notes — Field Guides to Read Aloud</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div id="nav-left" class="nav-left"></div>
+      <a href="#/" class="brand" aria-label="Adrift Notes Home">Adrift Notes</a>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <div class="loading">Loading field notes…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-title">Adrift Notes</span>
+      <span id="offline-status" class="offline-status" aria-live="polite">Preparing offline copy…</span>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

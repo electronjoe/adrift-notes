@@ -1,0 +1,12 @@
+{
+  "destinations": [
+    {
+      "slug": "kuala-lumpur",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "tagline": "A tin-rush mudbank turned equatorial metropolis—limestone caves, banana-leaf diplomacy, rogue macaques, and temples stacked beside skyscrapers.",
+      "stopCount": 6,
+      "highlightCount": 29
+    }
+  ]
+}
