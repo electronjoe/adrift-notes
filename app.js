@@ -99,7 +99,9 @@
     document.title = `${dest.name} — Adrift Notes`;
     setBackLink('#/', 'Destinations');
 
-    const stopsHtml = dest.stops.map((stop) => `
+    const stopsHtml = dest.stops.map((stop) => {
+      const hlLabel = stop.highlights.length === 1 ? '1 highlight' : `${stop.highlights.length} highlights`;
+      return `
       <a class="card" href="#/${encodeURIComponent(dest.slug)}/${encodeURIComponent(stop.slug)}">
         <div class="card-top">
           <h2 class="card-title">${escapeHtml(stop.name)}</h2>
@@ -107,11 +109,12 @@
         </div>
         <p class="card-desc">${escapeHtml(stop.teaser)}</p>
         <div class="card-foot">
-          <span>2.5 min overview &middot; ${stop.highlights.length} highlights</span>
+          <span>2.5 min overview &middot; ${hlLabel}</span>
           <span class="card-arrow" aria-hidden="true">Read &rarr;</span>
         </div>
       </a>
-    `).join('');
+    `;
+    }).join('');
 
     appEl.innerHTML = `
       <header class="page-header">
@@ -167,7 +170,7 @@
         </div>
       </article>
 
-      <h2 class="section-label">Must-See Highlights (${stop.highlights.length})</h2>
+      <h2 class="section-label">${stop.highlights.length === 1 ? 'Must-See Highlight' : `Must-See Highlights (${stop.highlights.length})`}</h2>
       <div class="card-list">
         ${highlightsHtml}
       </div>
@@ -214,6 +217,17 @@
          </a>`
       : `<span class="pager-spacer"></span>`;
 
+    const pagerHtml = (prev || next)
+      ? `<nav class="pager" aria-label="Adjacent highlights">
+           ${prevHtml}
+           ${nextHtml}
+         </nav>`
+      : '';
+
+    const returnLabel = stop.highlights.length === 1
+      ? `Back to ${stop.name}`
+      : `All highlights at ${stop.name}`;
+
     appEl.innerHTML = `
       <header class="page-header">
         <p class="kicker">${escapeHtml(stop.name)}</p>
@@ -230,13 +244,10 @@
         </div>
       </article>
 
-      <nav class="pager" aria-label="Adjacent highlights">
-        ${prevHtml}
-        ${nextHtml}
-      </nav>
+      ${pagerHtml}
 
       <div class="return-bar">
-        <a class="return-btn" href="${stopHref}">All highlights at ${escapeHtml(stop.name)}</a>
+        <a class="return-btn" href="${stopHref}">${escapeHtml(returnLabel)}</a>
       </div>
     `;
   }
