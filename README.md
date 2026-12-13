@@ -15,7 +15,7 @@ Live site: **https://electronjoe.github.io/adrift-notes/**
 - **Read-Aloud Pacing** (~145–150 wpm):
   - **Stop overview (~2.5 min)**: ~345–385 words (3–4 paragraphs).
   - **Highlight (~1.5 min)**: ~205–240 words (2–3 paragraphs).
-- **Highlight Count (1–5 per stop — earned, never forced)**: Include **1 to 5** highlights per stop strictly reflecting what is genuinely worth stopping to read aloud (never pad quick stops to hit a quota, and never repeat stories already covered in the overview).
+- **Highlight Count (1–5 per stop — earned, never forced)**: Include **1 to 5** highlights per stop strictly reflecting what is genuinely worth stopping to read aloud (never pad quick stops to hit a quota, and never repeat stories already covered in the overview—if a highlight overlaps the overview too much, omit it).
 - **Topics**: Naturally weave in history, food, geology, flora/fauna, famous people, economy, architecture, and religion.
 
 For the full end-to-end research, writing, JSON schema, and deployment playbook, see **[docs/tour-generation.md](docs/tour-generation.md)**.

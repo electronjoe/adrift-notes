@@ -14,9 +14,30 @@ MARKUP_RE = re.compile(r"(<[a-zA-Z/][^>]*>|\*\*|__|^#{1,6}\s)", re.MULTILINE)
 OVERVIEW_MIN, OVERVIEW_MAX = 340, 410
 HIGHLIGHT_MIN, HIGHLIGHT_MAX = 200, 255
 
+# Overview/highlight overlap heuristic: count distinctive two-word phrases
+# (stopwords and short words removed) that a highlight shares with its stop's
+# overview. Real retellings of the same anecdote score high; incidental shared
+# names (e.g. the stop's own name) score low.
+OVERLAP_WARN = 6
+STOPWORDS = set(
+    "the a an and or but of to in on at for with from by as is are was were be been "
+    "it its this that these those you your we our they their he she his her them "
+    "there here than then so if not no into onto over under about just like what "
+    "which who whom when where while also only very more most some any all one two three".split()
+)
+
 
 def word_count(paragraphs):
     return sum(len(p.split()) for p in paragraphs)
+
+
+def content_bigrams(paragraphs):
+    words = [
+        w
+        for w in re.findall(r"[a-z0-9']+", " ".join(paragraphs).lower())
+        if w not in STOPWORDS and len(w) > 3
+    ]
+    return {(words[i], words[i + 1]) for i in range(len(words) - 1)}
 
 
 def main():
@@ -95,6 +116,7 @@ def main():
                     f"{slug}/{s_slug}: has {len(highlights)} highlights (guideline is 1-5 earned highlights per stop)"
                 )
 
+            overview_bigrams = content_bigrams(overview)
             seen_hl_slugs = set()
             for hl in highlights:
                 h_slug = hl.get("slug", "")
@@ -117,6 +139,13 @@ def main():
                 for p in body:
                     if MARKUP_RE.search(p):
                         errors.append(f"{slug}/{s_slug}/{h_slug}: body contains raw HTML/Markdown markup")
+
+                shared = sorted(" ".join(b) for b in content_bigrams(body) & overview_bigrams)
+                if len(shared) >= OVERLAP_WARN:
+                    warnings.append(
+                        f"{slug}/{s_slug}/{h_slug}: overlaps stop overview ({len(shared)} shared phrases: "
+                        f"{', '.join(shared[:8])}) — cut the story from one place or drop the highlight"
+                    )
 
         if total_hl != entry.get("highlightCount"):
             errors.append(

@@ -41,7 +41,11 @@ Choose highlight counts strictly based on what is genuinely worth stopping to re
 
 **Rules for choosing highlights:**
 - **Never pad** a quick stop to hit an arbitrary quota.
-- **Zero overlap with the overview**: Do not re-tell the same anecdote in both the 2.5-minute overview and a highlight. Let the overview set the big picture, and make each highlight a distinct sight, story, or cultural decoder you tap on location.
+- **Zero overlap with the overview**: Do not re-tell the same anecdote in both the 2.5-minute overview and a highlight. Let the overview set the big picture, and make each highlight a distinct sight, story, or cultural decoder you tap on location. A listener who just heard the overview should learn something *new* in every highlight from its first sentence.
+- **Plan the split before writing**: For each stop, write a one-line list of the stories the overview will tell and a separate one-line list for each highlight. If any story appears on two lists, assign it to exactly one place before drafting.
+- **When in doubt, omit the highlight**: If a highlight's core story (same person, same legend, same date, same engineering fact) is already told in the overview, **drop that highlight** rather than paraphrasing it into a near-duplicate. If the highlight is the better home for the story, cut it from the overview instead and backfill the overview with something else. Fewer highlights is always better than a repeated one—a stop with 1 highlight is fine.
+- **Overlap audit after drafting**: Re-read each stop's overview immediately followed by each of its highlights, out loud if possible. Any highlight that makes you think "they just said that" gets cut or rewritten around a different subject. `scripts/validate.py` also flags highlights sharing 6+ distinctive phrases with their overview (see §6); treat those warnings as blockers for new content.
+- **Brief mentions are fine**: The overview may *name* a sight in passing ("the eleven-tiered shrine on the lake") so the highlight can tell its story; what it must not do is tell that story.
 - **1-highlight stops are first-class**: `app.js` automatically handles singular labels (`1 highlight`, `Must-See Highlight`) and hides the empty prev/next pager when a stop has 1 highlight.
 
 ---
@@ -131,6 +135,7 @@ Add a matching entry to the `destinations` array:
    node --check app.js && node --check sw.js
    ```
    Tune any overview or highlight outside the word-count target until `scripts/validate.py` exits with `0` errors.
+   Then resolve every **overlap warning** on the new destination (`overlaps stop overview (N shared phrases: ...)`): move the repeated story to one place only, or delete the highlight and update `highlightCount`. Shared phrases that are just the stop's own name are harmless; shared story details are not.
 4. **Commit and push to `main`**:
    ```bash
    git add data/index.json data/<slug>.json sw.js
