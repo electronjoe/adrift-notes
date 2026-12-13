@@ -15,6 +15,22 @@
       "tagline": "Clove-scented volcanic highlands, twin crater lakes, floating water temples, WWII sulfur hot springs, and black-sand dolphin shores.",
       "stopCount": 11,
       "highlightCount": 25
+    },
+    {
+      "slug": "lombok-tetebatu",
+      "name": "Lombok (Tetebatu)",
+      "country": "Indonesia",
+      "tagline": "Rinjani's green southern slopes—wood-fired coffee and coconut oil, terraced paddies, a jungle waterfall, fiery Sasak lunch, and a forest of rare black monkeys.",
+      "stopCount": 5,
+      "highlightCount": 11
+    },
+    {
+      "slug": "benoa-bali",
+      "name": "South Bali (Benoa)",
+      "country": "Indonesia",
+      "tagline": "Clifftop sea temples patrolled by ransom-savvy monkeys, a surf-built limestone peninsula, sunset Kecak chanting above Melasti Beach, and a highway floating across a mangrove bay.",
+      "stopCount": 4,
+      "highlightCount": 11
     }
   ]
 }

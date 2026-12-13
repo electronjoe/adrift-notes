@@ -1,0 +1,189 @@
+{
+  "slug": "benoa-bali",
+  "name": "South Bali (Benoa)",
+  "country": "Indonesia",
+  "intro": "Benoa Harbour sits on the edge of a mangrove lagoon at the busy southern tip of Bali, right where the island narrows into the Bukit—a parched limestone peninsula of sea cliffs, surf breaks, and temples balanced over the Indian Ocean. Today's loop runs from a clifftop sea temple guarded by professional monkey thieves, to a family-friendly lunch on the Uluwatu road, to a sunset Kecak performance at Melasti Beach, and back across the bay in time to sail.",
+  "stops": [
+    {
+      "slug": "uluwatu-temple",
+      "name": "Uluwatu Temple (Pura Luhur Uluwatu)",
+      "duration": "1.5 hours",
+      "teaser": "A sacred sea temple balanced on a seventy-meter limestone cliff at the edge of the Indian Ocean—guarded by gods, wind, and a troop of extremely organized monkeys.",
+      "topics": "Religion · History · Geology · Fauna",
+      "overview": [
+        "Welcome to the Bukit—literally 'the hill'—the stubby limestone fist that Bali shakes at the Indian Ocean from its southern tip. Up here the island's famous emerald rice terraces vanish entirely, replaced by scrubby dry forest, gnarled frangipani, and a rapidly multiplying crop of infinity pools. Drive to the very end of the road, walk past the ticket booth, and you arrive at Pura Luhur Uluwatu, a temple perched on the lip of a sheer cliff roughly seventy meters above the surf, as though someone placed a sacred ornament on the edge of a table and dared the ocean to knock it off.",
+        "The name explains itself once you are standing here. Ulu means head or tip, and watu means stone—this is the temple at the head of the rock. It is one of Bali's Sad Kahyangan, the six great sanctuaries believed to hold the whole island in spiritual balance, and it stands guard over the southwest, the direction associated with Rudra, the fierce, storm-browed aspect of Shiva. The Balinese do not build temples at random scenic overlooks to maximize social media engagement; they build them where the island needs protecting, and few places feel more exposed than this wind-hammered point where Bali simply runs out of land.",
+        "A few practical notes. Everyone entering must wear a sarong and a sash, and the temple lends them out at the gate, so you will soon be wrapped in borrowed cloth alongside a few hundred equally sheepish strangers. The innermost sanctuary is reserved for worshippers coming to pray; visitors stay in the outer grounds and along the clifftop paths, which is frankly where the drama lives anyway. Stick to the walls, mind the drop, and resist the urge to perch on any shrine for a photo. If a ceremony is underway, let the procession pass.",
+        "Above all, secure your belongings. The forest around the temple belongs to a troop of long-tailed macaques with a well-earned reputation for crime. Then walk the cliff path for the classic view back toward the temple's thatched shrines clinging to the precipice, watch the swell unroll in long blue corduroy lines toward the reef below, and let the salty wind sandblast whatever is left of your jet lag. It is hard to imagine a more theatrical place to say a prayer."
+      ],
+      "highlights": [
+        {
+          "slug": "dang-hyang-nirartha",
+          "title": "Dang Hyang Nirartha: The Sage Who Rose",
+          "teaser": "A wandering Javanese priest crossed to Bali on a gourd, reshaped its religion, and—so the story goes—vanished upward from this very cliff.",
+          "topics": "History · Religion · Famous People",
+          "body": [
+            "Around the end of the fifteenth century, as the great Hindu kingdom of Majapahit crumbled in Java, a Shaivite priest named Dang Hyang Nirartha crossed the narrow strait to Bali. Balinese tradition says he made the crossing floating on a gourd, which is either a miracle or the most committed act of minimalist packing in history. He arrived amid a wave of Javanese nobles, refugees, and ideas, and became high priest to the king of Gelgel, the dominant Balinese court of the age.",
+            "His influence is hard to overstate. Nirartha is credited with introducing the padmasana, the tall, empty stone throne for the supreme god that you will find in nearly every Balinese temple—left empty because the divine is too vast to depict. He is also said to have founded or inspired a string of sea temples along Bali's coast, including Tanah Lot and Rambut Siwi, spaced like a spiritual lighthouse network guarding the shoreline. Many of Bali's Brahmana priestly families trace their lineage straight back to him.",
+            "And this headland is where his story ends—or rather, where it pointedly doesn't. According to tradition, Nirartha came to Uluwatu late in life and attained moksha, liberation from the cycle of rebirth, departing upward from the cliff. The Balinese call it ngeluhur, to rise, which is why the temple carries the word luhur, meaning exalted, in its name. No body, no tomb—just sea breeze. As exits go, it beats a retirement home."
+          ]
+        },
+        {
+          "slug": "macaque-hostage-economy",
+          "title": "The Macaque Hostage Economy",
+          "teaser": "Uluwatu's monkeys don't just steal your sunglasses—scientists say they've built a ransom market with prices.",
+          "topics": "Fauna · Science",
+          "body": [
+            "Those fluffy long-tailed macaques lounging on the temple walls look adorable for roughly four seconds. Then one of them leaps onto a tourist's shoulder, plucks the sunglasses off her face, and retreats to a ledge just out of reach, where it waits with the serene patience of a professional negotiator. Moments later an attendant appears with a bag of fruit, a trade is made, and the glasses return slightly chewed. Congratulations: you have just witnessed one of the most studied criminal enterprises in the primate world.",
+            "Primatologists led by Jean-Baptiste Leca at Canada's University of Lethbridge spent years filming Uluwatu's monkeys and published their findings in 2021. They concluded that robbing and bartering here is a learned tradition passed between generations—youngsters pick it up by watching their elders, and seasoned adults are measurably better at it. Even more remarkably, the macaques seem to grasp value: the pricier the hostage, the bigger or better the food payment they hold out for before letting go of a phone versus, say, a hair clip. The researchers described it as a culturally maintained token economy, possibly the first documented among free-ranging animals.",
+            "Your defensive strategy is simple. Stow glasses, hats, earrings, and dangling jewelry before entering. Hold phones firmly, zip every bag, and carry no visible snacks. And never try to wrestle stolen goods back—these are wild animals with sharp canines and no fear whatsoever of litigation."
+          ]
+        },
+        {
+          "slug": "fossil-reef-cliffs",
+          "title": "A Coral Reef That Climbed Out of the Sea",
+          "teaser": "The cliff under your feet was once a tropical seabed—shoved skyward by colliding continents and now slowly being eaten by the ocean.",
+          "topics": "Geology · Geography",
+          "body": [
+            "Look at the pale rock beneath your feet and along the cliff face, and you are looking at the floor of an ancient tropical sea. The Bukit is built of limestone laid down millions of years ago, around the Miocene epoch, from the shells and skeletons of reef creatures—corals, shellfish, and microscopic plankton—piling up in warm shallow water. Meanwhile the Indo-Australian Plate kept grinding north beneath the Eurasian Plate, as it still does today, and the squeeze shoved this slab of old seabed up into the air. In other words, the temple sits on a fossil reef that got promoted.",
+            "Limestone behaves very differently from the volcanic soils of central Bali. Rainwater, slightly acidic, slowly dissolves it, so instead of flowing across the surface in rivers, water sinks straight through cracks into caves and underground channels. That is why the Bukit has almost no rivers, no rice terraces, and for most of its history a reputation as Bali's poor, parched cousin, where farmers coaxed cassava, corn, and peanuts out of thin red soil during the short wet season.",
+            "The ocean, meanwhile, is taking its slow revenge. Swells born in storms near Antarctica travel thousands of kilometers to slam into the base of the cliff, carving notches and sea caves that eventually undermine the rock above. Look for the darker undercut band near the waterline—that is erosion at work, one wave at a time, on a timescale the temple's priests can comfortably ignore."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ohana-bali-restaurant",
+      "name": "Meal at Ohana Bali Restaurant & Bar",
+      "duration": "1 hour",
+      "teaser": "A relaxed, family-minded refuel stop on the Uluwatu road—cold drinks, international comfort food, and a menu with an Indonesian side worth decoding.",
+      "topics": "Food · Economy · Culture",
+      "overview": [
+        "Ohana is a Hawaiian word meaning family, and if you have ever watched a certain animated film about a little girl and a small, destructive blue alien, you already know the rest of the line: nobody gets left behind, or forgotten. It is a fitting name for a restaurant on the Bukit, a peninsula where Hawaiian surf vocabulary arrived with the first board-toting Australians decades ago and never left. Ohana Bali Restaurant & Bar sits along Jalan Raya Uluwatu in Ungasan, the main artery running down the spine of the peninsula, handily placed between this morning's clifftop temple and this evening's beach.",
+        "From what travelers report, this is a relaxed, open-air, family-minded place rather than a see-and-be-seen beach club—breezy design, strings of fairy lights, and a reputation for a supervised children's play area that lets parents finish an entire meal while their offspring burn off energy on trampolines. The menu leans international, with pizza, pasta, salads, and brunch-style plates, alongside the Indonesian staples that nearly every Bali kitchen keeps on hand. Menus and details change, so treat this description as a sketch rather than a contract.",
+        "Use the break well. You are on the dry, sun-blasted upland of the Bukit, and the afternoon heat can be merciless, so order something cold—fresh juice, iced tea, a young coconut, or a frosty local lager—and drink more water than feels necessary. Indonesian dining runs at a gloriously unhurried pace; dishes tend to arrive whenever they are ready rather than in tidy courses, and asking for the bill is your job, not the server's. A simple 'bill, please' works, or try the Indonesian 'minta bon.'",
+        "Keep one eye on the clock. The Kecak performance at Melasti Beach starts around six, and arriving by five secures a decent seat and the full sunset. The drive down to the coast is short in kilometers, but traffic on the Bukit has a wicked sense of humor, especially in late afternoon as day-trippers converge on the cliffs for golden hour. So linger over dessert and one more iced drink, enjoy a rare moment of sitting still in the shade, and then gather your people—ohana, after all—and get rolling before the sun does."
+      ],
+      "highlights": [
+        {
+          "slug": "morning-of-the-earth-surf",
+          "title": "Morning of the Earth: The Film That Rewired the Bukit",
+          "teaser": "How two leashless surfers and one film camera turned a forgotten dry peninsula into some of Bali's priciest real estate.",
+          "topics": "History · Economy · Surf Culture",
+          "body": [
+            "In 1971, an Australian filmmaker named Alby Falzon brought two young surfers, the Sydney teenager Steve Cooney and the American Rusty Miller, to a remote stretch of cliffs below the Uluwatu temple. There was no proper road. As the story is usually told, they hiked in on footpaths and clambered down through a sea cave at Suluban to reach the water. Cooney was fifteen. With no leashes and nobody else in the lineup, they paddled out and became, as far as anyone can tell, the first people to ride the long, reeling left-hand waves that peel along Uluwatu's reef.",
+            "The footage became Morning of the Earth, released in early 1972 with a dreamy soundtrack and a back-to-nature spirit that hit the Australian surf world like a revelation. Almost overnight, the Bukit became a pilgrimage. Surfers arrived on rattling motorbikes, slept in rough clifftop warungs, and paid local families for rice, bananas, and a patch of floor.",
+            "Fifty-odd years later, the peninsula is unrecognizable. Clifftop shacks became guesthouses, guesthouses became boutique villas, and the villas now share the skyline with luxury resorts and thumping beach clubs. Land that once grew little more than cassava is now among the most expensive on the island. Every restaurant along this road with a Hawaiian name and a crowd of sunburned families is, in a sense, a direct descendant of two teenagers and a film camera."
+          ]
+        },
+        {
+          "slug": "indonesian-menu-decoder",
+          "title": "Decoding the Indonesian Side of the Menu",
+          "teaser": "Nasi, mie, goreng, pedas—a handful of words that unlock nearly every warung menu in Bali.",
+          "topics": "Food · Language",
+          "body": [
+            "Even at a restaurant leaning international, the Indonesian side of the menu is where the archipelago's cooking shows its hand, and a few words go a long way. Nasi means rice, mie means noodles, and goreng means fried. So nasi goreng is fried rice and mie goreng is fried noodles—the twin pillars of Indonesian comfort food, usually crowned with a fried egg, a heap of puffy krupuk crackers, and a few cucumber slices for moral support. Nasi campur, mixed rice, is a mound of rice ringed with small portions of whatever the kitchen has going: a curry, some greens, crispy fried tempeh, perhaps shredded chicken.",
+            "Look out for sate lilit, the Balinese take on satay, where minced fish or chicken is pounded with grated coconut and spice paste, then wrapped around a stalk of lemongrass and grilled. Ayam is chicken, ikan is fish, and babi is pork—a Balinese specialty, since this Hindu island happily roasts pigs inside the world's largest Muslim-majority nation. The sweet, molasses-thick soy sauce on the table is kecap manis, and its name is often cited as a distant cousin of the English word ketchup.",
+            "One crucial word remains: pedas, meaning spicy. If you want things gentle, say 'tidak pedas'—not spicy—and brace for it to be livelier than promised anyway. When it is over, 'terima kasih' means thank you."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kecak-melasti-beach",
+      "name": "Kecak Dance at Melasti Beach",
+      "duration": "2 hours",
+      "teaser": "Arrive at five, claim a seat above the sand, and watch dozens of chanting men become a forest, an army, and a storm as the sun sinks into the Indian Ocean.",
+      "topics": "Performance · Religion · History · Geology",
+      "overview": [
+        "For most of its history, the only way down to Melasti Beach was a scramble down the cliffs, which kept this sweep of sand largely to fishermen, local villagers, and the occasional sufficiently stubborn surfer. Then, in the 2010s, local authorities did something gloriously unsubtle: they carved a road straight through the limestone, slicing a canyon whose pale walls tower over you on the descent like the inside of a giant layer cake. The result is one of the most dramatic driveways in Bali, delivering you to a curving white-sand beach and water the color of a swimming pool brochure.",
+        "Tonight's performance takes place in an open-air amphitheater above the beach, timed so the sun drops toward the Indian Ocean behind the dancers. Be clear on one thing: this is not the famous Kecak at Uluwatu Temple, which plays nightly on a clifftop stage at the temple you visited earlier. Melasti's show is a separate production at a separate venue a few kilometers east, with its own crowd and a beach view. Arrive around five, find your seat, and confirm the start time on your ticket—most listings give six to seven, but island schedules are famously elastic. Beach entry and parking may be charged separately at the gate.",
+        "Here is what you are about to see. Dozens of bare-chested men in black-and-white checked sarongs file in and sit in concentric rings around a flickering lamp. There is no gamelan orchestra, no drums, no flutes. The entire soundtrack comes from human voices, chanting in rhythms so tight they sound almost mechanical. Inside the circle, costumed dancers act out an episode from the Ramayana, the Hindu epic of love, kidnapping, and a very large monkey army.",
+        "Bring water, a hat for the low early-evening sun, and patience for the stone seating, which was designed by someone who has clearly never sat on it for an hour. Phones are fine, but consider putting yours down for at least one scene; the sound is the point, and no speaker on earth reproduces it. And when the whole chorus leans back and roars, do not be alarmed—you are supposed to feel like you are sitting inside a storm."
+      ],
+      "highlights": [
+        {
+          "slug": "spies-limbak-1930s",
+          "title": "Walter Spies, Wayan Limbak & the 1930s Remix",
+          "teaser": "Ancient ritual or 1930s showbiz? The surprisingly modern, still-argued origin story of Bali's most famous performance.",
+          "topics": "History · Famous People · Performance",
+          "body": [
+            "Kecak looks ancient, and parts of it are. But the show as you know it took shape in the early 1930s in the village of Bedulu, near Ubud, through a collaboration that still sparks scholarly arguments. On one side was Walter Spies, a Moscow-born German painter and musician who settled in Bali in the late 1920s and became the island's unofficial cultural concierge, advising a steady stream of visiting artists, anthropologists, and filmmakers. On the other was I Wayan Limbak, a gifted Bedulu dancer who led the village's chanting men.",
+            "Around 1931, Spies was advising a German crew filming a movie called Island of Demons, and the story goes that he encouraged the chorus to swell its numbers and weave in scenes from the Ramayana—turning a ritual chant into a narrative spectacle for an audience. Limbak, meanwhile, had already been adding dramatic moves from the warrior baris dance to the role of the chorus leader. The Balinese scholar and choreographer I Wayan Dibia argues the islanders were developing the form before Spies ever showed up. The fairest verdict is a joint invention.",
+            "Limbak went on to take troupes abroad, helping make Kecak famous worldwide, and lived to an astonishing age—born around 1897, he died in 2003. Spies fared worse: interned by the Dutch as an enemy German after 1940, he drowned in 1942 when a Japanese bomb sank the ship carrying him and fellow prisoners."
+          ]
+        },
+        {
+          "slug": "ramayana-whos-who",
+          "title": "Who's Who in Tonight's Ramayana",
+          "teaser": "A golden deer, a ten-headed demon king, and a white monkey general—your cheat sheet for the story unfolding inside the circle.",
+          "topics": "Religion · Literature · Performance",
+          "body": [
+            "Kecak tells a compressed slice of the Ramayana, and knowing the cast makes the hour far less bewildering. Prince Rama, exiled to the forest, lives there with his devoted wife Sita and his loyal brother Laksmana. Exact scenes vary by troupe, but the story usually opens with a golden deer—really a demon in disguise—luring Rama deep into the woods so that Rahwana, the ten-headed demon king of Lanka, can snatch Sita. Watch for Rahwana's elaborate mask, all bulging eyes and swagger; he is the villain you will love to boo.",
+            "A noble bird named Jatayu tries to rescue Sita and is struck down. Then comes the star of every Balinese Kecak: Hanuman, the white monkey general, who slips into captivity to deliver Rama's ring to Sita as proof that rescue is coming. Hanuman is the crowd favorite—mischievous, acrobatic, and liable to clamber into the audience to steal a hat or pat a bald head. In many versions he is captured and set ablaze, then escapes and torches the demons' city with his own burning tail.",
+            "Meanwhile the seated chorus plays everything at once: the forest, the wind, the monkey army, the demon horde. When they flutter their fingers and sway, they are trees; when they surge and shout, they are soldiers. You are not watching a choir accompany a play. You are watching a crowd of men become the landscape."
+          ]
+        },
+        {
+          "slug": "cak-chorus-sanghyang-trance",
+          "title": "The Human Gamelan & Its Trance Roots",
+          "teaser": "Why the chant sounds like a machine, where it came from, and what the fire-walking hobbyhorse rider is really doing.",
+          "topics": "Music · Religion · Culture",
+          "body": [
+            "Listen closely and you will notice the chant is not one rhythm but several, stacked together. Sections of the circle each bark 'cak' on different beats, interlocking so precisely that the combined sound becomes a continuous, shimmering pulse. It copies the interlocking technique of the Balinese gamelan orchestra, where pairs of players hit alternating notes that only form a melody when combined. Somebody keeps time with a steady repeated syllable, a soloist sings a lead line, and a narrator voices the story—an orchestra built entirely from vocal cords.",
+            "The chanting descends from sanghyang, a family of sacred trance rituals that villages performed to ward off epidemics and malevolent spirits. In sanghyang dedari, young girls entered trance and danced as if possessed by heavenly nymphs, carried along by chanting choruses. In sanghyang jaran, a man in trance rides a hobbyhorse made of woven palm through a bonfire of burning coconut husks, kicking embers with his bare feet.",
+            "That is the origin of the fire dance often staged after the Kecak finale. Whether tonight's trance is genuine is between the performer and the gods, but the condition of his soles remains a genuine mystery. And that black-and-white checked cloth on the chorus is poleng, a pattern symbolizing the coexistence of opposites—light and dark, good and evil—that Balinese thought holds must stay in balance rather than one defeating the other."
+          ]
+        },
+        {
+          "slug": "melasti-purification-nyepi",
+          "title": "Melasti: The Beach Named for a Purification",
+          "teaser": "White-clad processions, sacred heirlooms washed in the surf, and the day of total silence that follows.",
+          "topics": "Religion · Culture",
+          "body": [
+            "The beach borrows its name from one of the great processions of the Balinese year. Melasti is a purification ceremony held in the days before Nyepi, the Balinese Hindu New Year, when whole villages dressed in white carry their temples' sacred objects—heirlooms, effigies, and the small portable shrines where deities are believed to reside—down to the sea or a sacred spring to be cleansed. The ocean, in Balinese thought, is the great purifier, able to absorb a year's accumulated impurity and dissolve it into the deep.",
+            "Picture it: long lines of worshippers under fringed parasols, gamelan clanging, offerings stacked high, all moving to the shoreline where priests sprinkle holy water. Local accounts say this beach was a ceremonial site for the village of Ungasan, hence the name, though Melasti processions fill beaches all over the island every spring.",
+            "What follows is even more remarkable. On the eve of the New Year, giant monster effigies called ogoh-ogoh are paraded through the streets amid noisy exorcisms and often burned. Then Bali goes completely silent for twenty-four hours. On Nyepi, nobody works, travels, or lights fires; the airport shuts, the roads empty, and even tourists are asked to stay inside their hotels. One explanation is that the silence persuades evil spirits the island is deserted, so they move along elsewhere. As a strategy for dealing with unwanted guests, it is beautifully simple."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "return-to-benoa",
+      "name": "Return to the Ship at Benoa Harbour",
+      "duration": "1 hour",
+      "teaser": "Back aboard by nine: a night drive past a 121-meter god on a giant bird and across a highway built over the sea.",
+      "topics": "Economy · Architecture · Ecology",
+      "overview": [
+        "All aboard who's going aboard—and with the ship sailing on its own schedule rather than yours, this is the one appointment of the day that does not accept island time. From Melasti, the drive back to Benoa usually takes somewhere between forty-five minutes and an hour, depending on traffic and the mood of the Bukit's narrow roads after dark. Build in a generous margin. The ship will not wait, and explaining that you missed it over one more fresh coconut would be a hard story to live down.",
+        "The route climbs back up through Ungasan and off the limestone plateau toward the narrow neck of the peninsula near Jimbaran. Somewhere along the way, keep watching the hills: you may glimpse a colossal floodlit figure of a god riding an enormous bird, looming over the rooftops like something from a dream brought on by too much sambal. Then comes the real surprise of the evening—a highway that runs straight across the sea.",
+        "The Bali Mandara Toll Road, opened in September 2013 in time for the APEC summit hosted on the island that October, stretches for roughly a dozen kilometers over the shallow waters of Benoa Bay, linking Nusa Dua, the airport area, and Benoa Harbour. It was built over water partly because the land route past the airport had nowhere left to widen. Notice that it even carries its own dedicated motorcycle lanes, a necessary concession in a country where scooters outnumber just about everything except rice grains. At night, the road lights shimmering on the bay are surprisingly lovely.",
+        "Benoa Harbour itself sits at the end of a long causeway on the bay's northern side, Bali's main gateway for cruise ships, fishing fleets, and fast boats to the outer islands, and one of Indonesia's busiest tuna ports—fish landed here end up in sashimi counters as far away as Japan. Glance out across the dark water as you approach. That quiet, unremarkable-looking lagoon was the battlefield in one of Bali's fiercest modern fights over who gets to shape the island's future. Then climb the gangway, find the nearest cold drink, and let somebody else do the driving for a while."
+      ],
+      "highlights": [
+        {
+          "slug": "garuda-wisnu-kencana",
+          "title": "Garuda Wisnu Kencana: The 28-Year Statue",
+          "teaser": "Taller than the Statue of Liberty and twenty-eight years in the making—the story of the giant god on the hill.",
+          "topics": "Architecture · Religion · Famous People",
+          "body": [
+            "That giant illuminated figure on the hilltop is Garuda Wisnu Kencana, and at about 121 meters from the base of its pedestal to the tip of Vishnu's crown, it is the tallest statue in Indonesia, comfortably out-towering the Statue of Liberty. It depicts Vishnu, the preserver god, riding Garuda, the mighty eagle-like bird who serves as his mount—and who also happens to be Indonesia's national emblem. Kencana means golden, and the statue's skin is a patchwork of copper-alloy plates bolted over a steel frame.",
+            "The Balinese sculptor Nyoman Nuarta conceived it in 1990 as the island's grand cultural landmark. Groundbreaking came in 1997, just in time for the Asian financial crisis to vaporize the money. For more than fifteen years the project sat famously unfinished, with Vishnu's head and torso and Garuda's head displayed as separate pieces in an old limestone quarry, like parts of a giant model kit someone had given up on. Tourists visited the fragments anyway.",
+            "In 2013 a new backer took over, and hundreds of segments were finally hoisted into the sky by cranes and assembled piece by piece. President Joko Widodo inaugurated the completed monument in September 2018, twenty-eight years after it was first sketched. Not everyone cheered—critics over the years questioned whether a commercial theme park was the right home for sacred imagery—but it now owns the southern skyline, especially when lit up at night."
+          ]
+        },
+        {
+          "slug": "benoa-bay-reclamation-fight",
+          "title": "Benoa Bay: Mangroves, Turtles & the Reclamation Fight",
+          "teaser": "How rock bands, students, and village councils stopped a developer from turning this lagoon into artificial islands.",
+          "topics": "Ecology · Economy · Politics",
+          "body": [
+            "The shallow bay you just crossed is fringed with mangroves—salt-tolerant trees standing on tangled stilt roots, nurseries for fish, crabs, and wading birds, and a living shield against storm surges. Much of this forest is protected inside the Ngurah Rai Forest Park, and it filters the runoff of several rivers before they reach the sea. To a developer, though, a shallow bay looks less like an ecosystem and more like real estate that has not been filled in yet.",
+            "Bali had seen that movie before. Starting in 1994, in the late Suharto years, a politically well-connected developer dredged sand to expand Serangan, a small island on the bay's eastern edge long known as Turtle Island, roughly tripling its size for a resort scheme that stalled for years after the regime fell. Fishing grounds and turtle nesting beaches suffered. The area is only now being built out as a tourism zone.",
+            "So when a private company won the governor's permission in 2012 to reclaim much of Benoa Bay for artificial resort islands, Bali erupted. A coalition called ForBALI, the Bali Forum Against Reclamation, rallied musicians, students, and—crucially—dozens of traditional village councils who argued the bay held sacred sites. 'Bali Tolak Reklamasi'—Bali Rejects Reclamation—banners appeared across the island for years. In 2018 the developer's permit lapsed, and in 2019 the bay was designated a maritime conservation area. In a place where big money usually wins, the mangroves did."
+          ]
+        }
+      ]
+    }
+  ]
+}
