@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adrift-notes-v5';
+const CACHE_NAME = 'adrift-notes-v6';
 
 const CORE_ASSETS = [
   './',

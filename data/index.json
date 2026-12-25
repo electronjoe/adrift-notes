@@ -31,6 +31,15 @@
       "tagline": "Clifftop sea temples patrolled by ransom-savvy monkeys, a surf-built limestone peninsula, sunset Kecak chanting above Melasti Beach, and a highway floating across a mangrove bay.",
       "stopCount": 4,
       "highlightCount": 11
+    },
+    {
+      "slug": "bangkok",
+      "name": "Bangkok (Chao Phraya)",
+      "country": "Thailand",
+      "tagline": "A sinking river-delta capital of gilded spires, recycled porcelain temples, roaring Thonburi canals, Portuguese sponge cakes, and the world's longest city name.",
+      "primerCount": 2,
+      "stopCount": 8,
+      "highlightCount": 25
     }
   ]
 }
