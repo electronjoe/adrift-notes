@@ -17,8 +17,22 @@
       .replace(/'/g, '&#39;');
   }
 
+  const SCOPE_LABELS = {
+    site: 'Site',
+    region: 'City / Region',
+    country: 'Country',
+    world: 'Continent / World'
+  };
+
   function renderParagraphs(paragraphs) {
     return paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
+  }
+
+  function renderScopeTag(scope) {
+    if (!scope || !Object.prototype.hasOwnProperty.call(SCOPE_LABELS, scope)) {
+      return '';
+    }
+    return `<span class="scope-tag scope-${escapeHtml(scope)}">${escapeHtml(SCOPE_LABELS[scope])}</span>`;
   }
 
   function setBackLink(href, label) {
@@ -68,7 +82,14 @@
     document.title = 'Adrift Notes — Field Guides to Read Aloud';
     setBackLink(null);
 
-    const cards = index.destinations.map((dest) => `
+    const cards = index.destinations.map((dest) => {
+      const counts = [];
+      if (dest.primerCount > 0) {
+        counts.push(dest.primerCount === 1 ? '1 primer' : `${dest.primerCount} primers`);
+      }
+      counts.push(dest.stopCount === 1 ? '1 stop' : `${dest.stopCount} stops`);
+      counts.push(dest.highlightCount === 1 ? '1 highlight' : `${dest.highlightCount} highlights`);
+      return `
       <a class="card" href="#/${encodeURIComponent(dest.slug)}">
         <div class="card-top">
           <h2 class="card-title">${escapeHtml(dest.name)}</h2>
@@ -76,11 +97,12 @@
         </div>
         <p class="card-desc">${escapeHtml(dest.tagline)}</p>
         <div class="card-foot">
-          <span>${dest.stopCount} stops &middot; ${dest.highlightCount} highlights</span>
+          <span>${counts.join(' &middot; ')}</span>
           <span class="card-arrow" aria-hidden="true">Open &rarr;</span>
         </div>
       </a>
-    `).join('');
+    `;
+    }).join('');
 
     appEl.innerHTML = `
       <header class="page-header">
@@ -98,6 +120,31 @@
     const dest = await getDestination(destSlug);
     document.title = `${dest.name} — Adrift Notes`;
     setBackLink('#/', 'Destinations');
+
+    const primers = Array.isArray(dest.primers) ? dest.primers : [];
+    const primersSection = primers.length > 0
+      ? `
+      <h2 class="section-label">${primers.length === 1 ? 'Destination Primer' : `Destination Primers (${primers.length})`}</h2>
+      <div class="card-list">
+        ${primers.map((primer) => `
+          <a class="card primer-card" href="#/${encodeURIComponent(dest.slug)}/primer/${encodeURIComponent(primer.slug)}">
+            <div class="card-top">
+              <h3 class="card-title">${escapeHtml(primer.title)}</h3>
+              <span class="card-badge">2.5 min</span>
+            </div>
+            <p class="card-desc">${escapeHtml(primer.teaser)}</p>
+            <div class="card-foot">
+              <span class="card-meta">
+                ${renderScopeTag(primer.scope)}
+                <span>${escapeHtml(primer.topics)}</span>
+              </span>
+              <span class="card-arrow" aria-hidden="true">Read &rarr;</span>
+            </div>
+          </a>
+        `).join('')}
+      </div>
+      `
+      : '';
 
     const stopsHtml = dest.stops.map((stop) => {
       const hlLabel = stop.highlights.length === 1 ? '1 highlight' : `${stop.highlights.length} highlights`;
@@ -122,9 +169,73 @@
         <h1 class="page-title">${escapeHtml(dest.name)}</h1>
         <p class="page-subtitle">${escapeHtml(dest.intro)}</p>
       </header>
+      ${primersSection}
       <h2 class="section-label">Itinerary Stops (Any Order)</h2>
       <div class="card-list">
         ${stopsHtml}
+      </div>
+    `;
+  }
+
+  async function renderPrimer(destSlug, primerSlug) {
+    const dest = await getDestination(destSlug);
+    const primers = Array.isArray(dest.primers) ? dest.primers : [];
+    const idx = primers.findIndex((p) => p.slug === primerSlug);
+    if (idx === -1) {
+      renderNotFound('Primer not found.', `#/${encodeURIComponent(dest.slug)}`, dest.name);
+      return;
+    }
+
+    const primer = primers[idx];
+    const prev = idx > 0 ? primers[idx - 1] : null;
+    const next = idx < primers.length - 1 ? primers[idx + 1] : null;
+    const destHref = `#/${encodeURIComponent(dest.slug)}`;
+
+    document.title = `${primer.title} — ${dest.name} — Adrift Notes`;
+    setBackLink(destHref, dest.name);
+
+    const prevHtml = prev
+      ? `<a class="pager-link prev" href="${destHref}/primer/${encodeURIComponent(prev.slug)}">
+           <span class="pager-dir">&larr; Previous</span>
+           <span class="pager-title">${escapeHtml(prev.title)}</span>
+         </a>`
+      : `<span class="pager-spacer"></span>`;
+
+    const nextHtml = next
+      ? `<a class="pager-link next" href="${destHref}/primer/${encodeURIComponent(next.slug)}">
+           <span class="pager-dir">Next &rarr;</span>
+           <span class="pager-title">${escapeHtml(next.title)}</span>
+         </a>`
+      : `<span class="pager-spacer"></span>`;
+
+    const pagerHtml = (prev || next)
+      ? `<nav class="pager" aria-label="Adjacent primers">
+           ${prevHtml}
+           ${nextHtml}
+         </nav>`
+      : '';
+
+    appEl.innerHTML = `
+      <header class="page-header">
+        <p class="kicker">${escapeHtml(dest.name)} &middot; Destination Primer</p>
+        <h1 class="page-title">${escapeHtml(primer.title)}</h1>
+        <div class="meta-row">
+          <span class="meta-pill">2.5 min read-aloud</span>
+          ${renderScopeTag(primer.scope)}
+          <span>${escapeHtml(primer.topics)}</span>
+        </div>
+      </header>
+
+      <article class="tour-article">
+        <div class="prose">
+          ${renderParagraphs(primer.body)}
+        </div>
+      </article>
+
+      ${pagerHtml}
+
+      <div class="return-bar">
+        <a class="return-btn" href="${destHref}">Back to ${escapeHtml(dest.name)}</a>
       </div>
     `;
   }
@@ -148,7 +259,10 @@
         </div>
         <p class="card-desc">${escapeHtml(hl.teaser)}</p>
         <div class="card-foot">
-          <span>${escapeHtml(hl.topics)}</span>
+          <span class="card-meta">
+            ${renderScopeTag(hl.scope)}
+            <span>${escapeHtml(hl.topics)}</span>
+          </span>
           <span class="card-arrow" aria-hidden="true">Read &rarr;</span>
         </div>
       </a>
@@ -234,6 +348,7 @@
         <h1 class="page-title">${escapeHtml(hl.title)}</h1>
         <div class="meta-row">
           <span class="meta-pill">1.5 min read-aloud</span>
+          ${renderScopeTag(hl.scope)}
           <span>${escapeHtml(hl.topics)}</span>
         </div>
       </header>
@@ -271,6 +386,8 @@
         await renderDestination(parts[0]);
       } else if (parts.length === 2) {
         await renderStop(parts[0], parts[1]);
+      } else if (parts[1] === 'primer') {
+        await renderPrimer(parts[0], parts[2]);
       } else {
         await renderHighlight(parts[0], parts[1], parts[2]);
       }

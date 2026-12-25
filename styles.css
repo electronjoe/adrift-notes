@@ -265,14 +265,64 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
   font-size: 0.82rem;
   color: var(--ink-faint);
 }
 
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  min-width: 0;
+}
+
 .card-arrow {
+  flex-shrink: 0;
   color: var(--accent);
   font-weight: 700;
   font-size: 0.95rem;
+}
+
+/* Primer card subtle accent */
+.card.primer-card {
+  border-left: 3px solid var(--accent-warm);
+}
+
+/* Geographic zoom-lens scope tags */
+.scope-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.52rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.scope-site {
+  background: #EBF2EF;
+  color: #1E5649;
+}
+
+.scope-region {
+  background: #EBF1F6;
+  color: #2F4F6B;
+}
+
+.scope-country {
+  background: #F7ECE6;
+  color: #9E4724;
+}
+
+.scope-world {
+  background: #F2ECF4;
+  color: #5C3B66;
 }
 
 /* Readable tour prose */
