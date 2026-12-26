@@ -40,6 +40,15 @@
       "primerCount": 2,
       "stopCount": 8,
       "highlightCount": 25
+    },
+    {
+      "slug": "hanoi-ninh-binh",
+      "name": "Hanoi & Ninh Binh",
+      "country": "Vietnam",
+      "tagline": "A two-hour drive south from Hanoi's French Quarter across flat delta dikes to ancient Hoa Lu, 500-step dragon ridges, flooded UNESCO caves, and herb-fed mountain goat.",
+      "primerCount": 2,
+      "stopCount": 7,
+      "highlightCount": 18
     }
   ]
 }
